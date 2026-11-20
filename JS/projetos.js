@@ -38,26 +38,12 @@ fetch("projeto.json")
     });
 
 const botaoTodos = document.querySelector("#filtro-todos");
-const botaoPortfólio = document.querySelector("#filtro-Portfólio");
-const botaoNexum = document.querySelector("#filtro-Nexum");
-const botaoNexoraAI = document.querySelector("#filtro-Nexora-AI");
-const botaoCodeFix = document.querySelector("#filtro-CodeFix");
-const botaoGTA6 = document.querySelector("#filtro-GTA-6");
-const botaoJavaFundations = document.querySelector("#filtro-JavaFundations");
-const botaoCalculadoraSimples = document.querySelector("#filtro-Calculadora-Simples");
-const botaoQuizPython = document.querySelector("#filtro-Quiz-Python");
-const botaoMeuPrimeiroBot = document.querySelector("#filtro-Meu-Primeiro-Bot");
+const botaoPrincipais = document.querySelector("#filtro-principais");
+const botaoSecundarios = document.querySelector("#filtro-secundarios");
 const contagem = document.querySelector("#contagem");
 
 
 botaoTodos.addEventListener("click", () => mostrar(todos));
-botaoPortfólio.addEventListener("click", () => filtrar("Portfólio"));
-botaoNexum.addEventListener("click", () => filtrar("Nexum"));
-botaoNexoraAI.addEventListener("click", () => filtrar("Nexora-AI"));
-botaoCodeFix.addEventListener("click", () => filtrar("CodeFix"));
-botaoGTA6.addEventListener("click", () => filtrar("GTA-6"));
-botaoJavaFundations.addEventListener("click", () => filtrar("JavaFundations"));
-botaoCalculadoraSimples.addEventListener("click", () => filtrar("Calculadora-Simples"));
-botaoQuizPython.addEventListener("click", () => filtrar("Quiz-Python"));
-botaoMeuPrimeiroBot.addEventListener("click", () => filtrar("Meu-Primeiro-Bot"));
+botaoPrincipais.addEventListener("click", () => filtrar("Projetos Principais"));
+botaoSecundarios.addEventListener("click", () => filtrar("Projetos Secundários"));
 

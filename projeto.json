@@ -1,47 +1,57 @@
 [
     {
         "titulo": "Portfólio",
-        "descricao": "Site pessoal desenvolvido com HTML, CSS e JavaScript para apresentar meus projetos, habilidades, tecnologias e certificados. Possui navegação entre páginas, layout responsivo e funcionalidade de alternância entre modo claro e escuro.",
-        "categoria": "Portfólio"
+        "descricao": "Site pessoal desenvolvido com HTML, CSS e JavaScript para apresentar projetos, habilidades e certificados, com layout responsivo e alternância entre temas claro e escuro.",
+        "categoria": "Projetos Principais"
     },
     {
         "titulo": "Nexum",
-        "descricao": "Plataforma gratuita que conecta estudantes e mentores voluntários, promovendo acesso à educação.",
-        "categoria": "Nexum"
+        "descricao": "Plataforma educacional que conecta estudantes a mentores voluntários, oferecendo um ambiente de aprendizado e compartilhamento de conhecimentos.",
+        "categoria": "Projetos Principais"
     },
     {
         "titulo": "Nexora AI",
-        "descricao": "Aplicação web que utiliza inteligência artificial para gerar landing pages a partir de comandos do usuário. Desenvolvida com HTML, CSS, JavaScript, Node.js, Express e integração com a API da Groq.",
-        "categoria": "Nexora-AI"
+        "descricao": "Aplicação web que gera landing pages a partir de comandos do usuário, utilizando HTML, CSS, JavaScript, Node.js, Express e API da Groq.",
+        "categoria": "Projetos Principais"
     },
     {
         "titulo": "GTA 6",
-        "descricao": "Projeto de página web temática do jogo GTA VI, desenvolvido utilizando HTML, CSS e JavaScript, com elementos interativos, personalização visual e alteração dinâmica do plano de fundo.",
-        "categoria": "GTA-6"
+        "descricao": "Página temática inspirada em GTA VI, desenvolvida com HTML, CSS e JavaScript, contendo elementos interativos e personalização dinâmica do plano de fundo.",
+        "categoria": "Projetos Principais"
     },
     {
         "titulo": "CodeFix",
-        "descricao": "Projeto desenvolvido utilizando HTML, CSS, JavaScript e inteligência artificial.",
-        "categoria": "CodeFix"
+        "descricao": "Aplicação web desenvolvida com HTML, CSS, JavaScript e inteligência artificial, explorando recursos de programação assistida por IA.",
+        "categoria": "Projetos Principais"
     },
     {
         "titulo": "JavaFundations",
-        "descricao": "Projetos e exercícios desenvolvidos em Java durante o curso Java Foundations do SENAI, utilizando conceitos de lógica de programação, variáveis, operadores, estruturas condicionais, entrada de dados com Scanner e fundamentos de programação orientada a objetos.",
-        "categoria": "JavaFundations"
+        "descricao": "Coleção de exercícios desenvolvidos em Java durante o curso Java Foundations do SENAI, abordando lógica de programação, estruturas condicionais, variáveis e orientação a objetos.",
+        "categoria": "Projetos Secundários"
     },
     {
         "titulo": "Quiz - Python",
-        "descricao": "Projeto de perguntas e respostas desenvolvido em Python.",
-        "categoria": "Quiz-Python"
+        "descricao": "Jogo de perguntas e respostas desenvolvido em Python, aplicando conceitos básicos de lógica e programação.",
+        "categoria": "Projetos Secundários"
     },
     {
         "titulo": "Calculadora - Simples",
-        "descricao": "Programa desenvolvido para realizar operações matemáticas.",
-        "categoria": "Calculadora-Simples"
+        "descricao": "Programa desenvolvido em python para realizar operações matemáticas básicas, aplicando conceitos fundamentais de programação.",
+        "categoria": "Projetos Secundários"
     },
     {
         "titulo": "Meu Primeiro Bot",
-        "descricao": "Jogo desenvolvido pela Mimo com 4 perguntas e respostas.",
-        "categoria": "Meu-Primeiro-Bot"
+        "descricao": "Primeiro projeto desenvolvido na Mimo: um bot interativo em python que faz 4 perguntas ao usuário e fornece respostas personalizadas.",
+        "categoria": "Projetos Secundários"
+    },
+    {
+        "titulo": "Calculadora - JS",
+        "descricao": "Calculadora web desenvolvida com HTML, CSS e JavaScript para realizar operações matemáticas por meio de uma interface interativa.",
+        "categoria": "Projetos Secundários"
+    },
+    {
+        "titulo": "Lâmpada",
+        "descricao": "Projeto interativo desenvolvido com HTML, CSS e JavaScript que permite controlar os estados de uma lâmpada virtual.",
+        "categoria": "Projetos Secundários"
     }
 ]
