@@ -25,6 +25,36 @@
         "categoria": "Projetos Principais"
     },
     {
+        "titulo": "Spotify",
+        "descricao": "Recriação da interface do Spotify, com foco em organização de componentes e desenvolvimento front-end.",
+        "categoria": "Projetos Principais"
+    },
+    {
+        "titulo": "Pedra papel e tesoura",
+        "descricao": "Jogo interativo desenvolvido com HTML, CSS e JavaScript, com escolhas dinâmicas e identificação do vencedor.",
+        "categoria": "Projetos Principais"
+    },
+    {
+        "titulo": "Valora",
+        "descricao": "Comparador de produtos e preços com busca dinâmica, consumo de API e visualização de dados em gráficos.",
+        "categoria": "Projetos Principais"
+    },
+    {
+        "titulo": "Mario Jump",
+        "descricao": "Jogo interativo inspirado no clássico Super Mario, desenvolvido com HTML, CSS e JavaScript. Implementa mecânica de pulo, detecção de colisões, controle de partida e sistema de reinicialização.",
+        "categoria": "Projetos Principais"
+    },
+    {
+        "titulo": "Chat em tempo real",
+        "descricao": "Aplicação de bate-papo com comunicação instantânea entre usuários utilizando WebSockets e Node.js.",
+        "categoria": "Projetos Principais"
+    },
+    {
+        "titulo": "Google Tradutor",
+        "descricao": "Aplicação web de tradução de textos entre diferentes idiomas, desenvolvida com React e Tailwind CSS, integrada à API MyMemory para realizar traduções em tempo real.",
+        "categoria": "Projetos Principais"
+    },
+    {
         "titulo": "JavaFundations",
         "descricao": "Coleção de exercícios desenvolvidos em Java durante o curso Java Foundations do SENAI, abordando lógica de programação, estruturas condicionais, variáveis e orientação a objetos.",
         "categoria": "Projetos Secundários"

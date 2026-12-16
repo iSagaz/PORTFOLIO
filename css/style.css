@@ -205,3 +205,50 @@ img {
 .filtros button:active {
     transform: scale(0.96);
 }
+
+.introducao-react {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #1B2B49;
+    border: 1px solid #365784;
+    border-radius: 5px;
+    box-shadow: 0 8px 25px rgba(37, 99, 235, 0.18);
+    transition: all 0.25s ease-in-out;
+}
+
+.introducao-react:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 30px rgba(59, 130, 246, 0.30);
+}
+
+.introducao-react h1 {
+    color: #93C5FD;
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+.introducao-react p {
+    color: #F8FAFC;
+    font-size: 15px;
+    line-height: 1.7;
+}
+.escuro .introducao-react {
+    background-color: #17263F;
+    border-color: #263e64;
+}
+
+@media (max-width: 600px) {
+    .introducao-react {
+        margin: 20px 10px;
+        padding: 15px;
+    }
+
+    .introducao-react h1 {
+        font-size: 21px;
+    }
+
+    .introducao-react p {
+        font-size: 14px;
+    }
+}
