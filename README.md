@@ -6,10 +6,6 @@ Este projeto foi desenvolvido para apresentar minha trajetória na programação
 
 O portfólio também representa minha evolução como desenvolvedor, servindo como um espaço para compartilhar experiências práticas e explorar diferentes tecnologias.
 
-## 🚀 Acesse o portfólio
-
-🔗 **[Visualizar meu portfólio](COLOQUE_AQUI_O_LINK_DO_SITE)**
-
 ## 📌 Sobre o projeto
 
 O site foi desenvolvido com o objetivo de centralizar minhas informações profissionais e acadêmicas, apresentar meus projetos e disponibilizar um canal de contato.
