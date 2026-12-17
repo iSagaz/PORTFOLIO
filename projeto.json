@@ -55,6 +55,11 @@
         "categoria": "Projetos Principais"
     },
     {
+        "titulo": "Dashboards PowerBI",
+        "descricao": "Coleção de dashboards interativos desenvolvidos com Power BI, explorando Business Intelligence, tratamento de dados com Power Query e visualização de indicadores nas áreas de vendas, produção, recursos humanos e financeiro.",
+        "categoria": "Projetos Principais"
+    },
+    {
         "titulo": "JavaFundations",
         "descricao": "Coleção de exercícios desenvolvidos em Java durante o curso Java Foundations do SENAI, abordando lógica de programação, estruturas condicionais, variáveis e orientação a objetos.",
         "categoria": "Projetos Secundários"
